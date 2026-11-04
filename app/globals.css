@@ -669,6 +669,8 @@ summary {
   font-weight: 700;
 }
 
+.booklet-download { margin: 0 0 2rem; }
+
 .learning-card-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
