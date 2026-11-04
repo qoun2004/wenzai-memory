@@ -61,6 +61,12 @@ export default function Home() {
       </section>
 
       <section className="section site-width" aria-label="協會歷年課程入口"><p className="eyebrow">協會歷年課程</p><h2>日托試辦計畫的手作紙課程</h2><p>王柏傑老師指導，將蚵殼粉、小麥桿與日曆紙碎屑融入手作紙。</p><Link className="button button-accent" href="/about#past-courses">查看協會過去課程與照片 →</Link></section>
+      <section className="section section-tint" aria-label="摃梗子計畫近期成果">
+        <div className="site-width intro-split">
+          <div><p className="eyebrow">近期成果｜2026.11</p><h2>新教案圖卡、地方敘事整理與五分鐘影片精剪</h2></div>
+          <div className="intro-copy"><p>近期將耆老訪談、摃梗工作坊、黑豆種植與豆腐DIY等素材重新整合；網站先公開可安心使用的教案圖卡與進度摘要，審看版影片及待核對工序不作正式成果發布。</p><Link className="button button-accent" href="/projects/gonggen#recent-results">查看近期成果 →</Link></div>
+        </div>
+      </section>
       <section className="section site-width intro-split">
         <div>
           <p className="eyebrow">網站定位</p>

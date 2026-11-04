@@ -4,6 +4,7 @@ import SongArchive from "./song-archive";
 import ScheduleUpdate from "./schedule-update";
 import HomeTrial from "./home-trial";
 import LearningPosters from "./learning-posters";
+import RecentResults from "./recent-results";
 import { PageHero, StatusBadge } from "../../components";
 
 export const metadata: Metadata = {
@@ -53,6 +54,7 @@ export default function GonggenProjectPage() {
         <p className="material-credit">社群原文連結由專案團隊提供；貼文全文、發布日期與互動資訊以Facebook原頁面為準，本頁不另推估觸及或互動數。</p>
       </section>
       <ScheduleUpdate />
+      <RecentResults />
       <HomeTrial />
       <LearningPosters />
       <section className="section site-width" id="documentary-progress">

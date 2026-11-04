@@ -661,6 +661,32 @@ summary {
   font-size: 0.84rem;
 }
 
+.recent-results-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  margin-top: 1.5rem;
+  font-weight: 700;
+}
+
+.learning-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.learning-card-grid-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.learning-card { margin: 0; border: 1px solid var(--line); background: var(--white); }
+.learning-card > a { display: block; overflow: hidden; background: #ece6d8; }
+.learning-card img { display: block; width: 100%; height: auto; transition: transform 180ms ease; }
+.learning-card > a:hover img,
+.learning-card > a:focus-visible img { transform: scale(1.012); }
+.learning-card figcaption { display: grid; grid-template-columns: auto 1fr auto; gap: .75rem; align-items: center; padding: .9rem 1rem; }
+.learning-card figcaption span { color: var(--clay); font-weight: 800; }
+.learning-card figcaption strong { font-family: "Noto Serif TC", serif; }
+.learning-card figcaption a { font-size: .76rem; font-weight: 700; white-space: nowrap; }
+.learning-legacy-heading { margin-top: 4.5rem; }
+
 .brand small {
   color: rgba(255, 255, 255, 0.65);
   font-size: 0.68rem;
@@ -1542,6 +1568,8 @@ summary {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .learning-card-grid-three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
   .partner-card { grid-template-columns: 1fr 1fr; }
 
   .program-structure {
@@ -1662,6 +1690,11 @@ summary {
   .usability-grid {
     grid-template-columns: 1fr;
   }
+
+  .learning-card-grid,
+  .learning-card-grid-three { grid-template-columns: 1fr; }
+  .learning-card figcaption { grid-template-columns: auto 1fr; }
+  .learning-card figcaption a { grid-column: 2; }
 
   .field-photo-wide { grid-column: auto; }
   .field-photo-wide img { aspect-ratio: 4 / 3; }
