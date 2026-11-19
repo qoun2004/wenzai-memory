@@ -63,7 +63,7 @@ export default function EducationPage() {
           <figure className="field-photo"><img loading="lazy" src="/field-notes/black-bean-20260916/C0143.jpg" alt="曳引機翻鬆土壤的正面近景" /><figcaption>曳引機翻鬆土壤，為後續播種做準備。</figcaption></figure>
         </div>
         <div className="usability-grid">
-          <article><strong>目前進度</strong><p>已進行鬆土與整地紀錄，尚未播種。後續持續補上播種與生長觀察，連結黑豆及豆腐DIY食農教學。</p></article>
+          <article><strong>目前進度</strong><p>已完成鬆土、整地與兒盟種植活動紀錄；後續田間回訪拍到豆莢，但田區缺水、長勢不佳。</p></article>
           <article><strong>跟著土地的時間</strong><p>種植至收成可能跨越本次專案預定執行期；依實際農事進度持續記錄，不預先將收成列為完成成果。</p></article>
           <article><strong>歷史素材分開呈現</strong><p>淑芳姐先前提供的黑豆照片與影片，作為過往種植紀錄及教學備案，補充作物生命週期，不代表本次已完成播種或收成。</p><a href="#black-bean-history">查看過往黑豆種植紀錄</a></article>
         </div>
@@ -96,8 +96,8 @@ export default function EducationPage() {
             <figcaption>社區客廳的戶外大鼎灶與工作區，讓炊煮、解說和參與者觀看能在同一個場域發生。</figcaption>
           </figure>
           <figure className="field-photo">
-            <img src="/field-notes/tofu-workshop-20260721/elder.jpg" alt="在地豆腐第四代長輩於黑豆豆漿活動現場分享製作經驗" />
-            <figcaption>在地經營豆腐的第四代長輩受邀到場示範；姓名與家族豆腐店資料待協會補充確認。</figcaption>
+            <img src="/field-notes/tofu-workshop-20260721/elder.jpg" alt="曾家第三代老師傅於黑豆豆漿活動現場分享製作經驗" />
+            <figcaption>曾家第三代老師傅受邀示範，陳鈺益後來向他學習豆腐製作。舊店以在地黃豆為主。</figcaption>
           </figure>
           <figure className="field-photo">
             <img src="/field-notes/tofu-workshop-20260721/stirring.jpg" alt="長輩持續攪拌鍋內黑豆豆漿與豆渣" />
@@ -119,7 +119,7 @@ export default function EducationPage() {
         <div className="usability-grid">
           <article><strong>紀錄片可用</strong><p>適合作為豆腐庄與當代黑豆食農段落的場域建立、手部特寫、製程蒙太奇、居民互動與成品畫面。</p></article>
           <article><strong>教案可用</strong><p>可依影像拆解炊煮、攪拌、過濾、入模、包覆、壓製與成形，後續補上材料比例、溫度、時間及安全提醒。</p></article>
-          <article><strong>仍需補充</strong><p>第四代長輩姓名、豆腐店沿革、黑豆來源、完整配方、陳鈺益的帶領角色，以及社區客廳獲獎名稱與年份。</p></article>
+          <article><strong>仍需補充</strong><p>曾老師傅姓名、黑豆來源、完整配方，以及社區客廳獲獎名稱與年份。</p></article>
         </div>
         <p className="material-credit">活動日期：2026.07.21（依原始檔案時間）｜地點：塭仔社區客廳／「塭仔的青春美夢」場域｜影像拍攝：黃建凱｜原始素材：140支短片、約44分鐘。現場另有不同團隊因另一專案採集黑豆內容；網站不將其拍攝工作列為本案成果。</p>
       </section>

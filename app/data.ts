@@ -6,6 +6,7 @@ export const navItems = [
   { label: "行動與計畫", href: "/actions" },
   { label: "食農教育", href: "/education" },
   { label: "地方典藏", href: "/archive" },
+  { label: "2026 成果", href: "/projects/gonggen/results" },
 ];
 
 export const associationSources = {
@@ -33,7 +34,7 @@ export const themes = [
     title: "摃梗：從記憶到復刻",
     description:
       "從老摃梗、鹽地雜糧與換工記憶，走到刺竹採集、重新製作、實際操作與教案。",
-    status: "田野與拍攝進行中",
+    status: "2026 成果已整理",
     href: "/projects/gonggen",
   },
   {
@@ -41,7 +42,7 @@ export const themes = [
     title: "把田裡的故事再唱一次",
     description:
       "黃哲永老師從耆老記憶與地方資料出發，整理並創作新的歌謠，讓聲音成為記憶的線索。",
-    status: "第五場工作坊籌備中",
+    status: "五場工作坊已完成",
     href: "/projects/gonggen#songs",
   },
   {

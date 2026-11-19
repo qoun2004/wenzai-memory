@@ -43,7 +43,7 @@ const mapClusters: Array<{
         status: "人物資料待補",
       },
       {
-        name: "唐榮",
+        name: "唐容",
         role: "地方耆老／首位正式訪談",
         relation: "摃梗、換工與農村生活記憶",
         initials: "唐",

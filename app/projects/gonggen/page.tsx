@@ -20,7 +20,7 @@ export default function GonggenProjectPage() {
         eyebrow="協會主題子計畫｜2026"
         title="摃梗：鹽地雜糧的記憶與新生"
         lead="當一件工具逐漸離開日常生活，與它相連的土地、作物、換工、歌謠、飲食與人際關係，要如何被記住，並重新成為今天仍有人願意使用的地方文化？"
-        note="「摃梗」的地方讀音、正確寫法、作物與操作名稱，將依耆老訪談及實物確認持續修訂。"
+        note="東石與嘉義沿海以「摃梗」稱呼這項脫粒勞動與工具；耞、連枷是文獻中的相關名稱。"
       />
       <section className="project-parent-bar">
         <div className="site-width project-parent-inner">
@@ -34,12 +34,12 @@ export default function GonggenProjectPage() {
       </section>
       <section className="section site-width">
         <div className="fact-strip">
-          <div className="fact"><strong>4條</strong><span>已整理訪談／技藝人物線</span></div>
+          <div className="fact"><strong>超過10位</strong><span>尋訪與訪談對象</span></div>
           <div className="fact"><strong>5場</strong><span>歌謠工作坊</span></div>
-          <div className="fact"><strong>1支</strong><span>五分鐘紀錄片</span></div>
-          <div className="fact"><strong>日期待定</strong><span>成果活動延期</span></div>
+          <div className="fact"><strong>1支</strong><span>超過五分鐘紀錄片</span></div>
+          <div className="fact"><strong>11月9日</strong><span>成果展已完成</span></div>
         </div>
-        <p className="project-progress-note">原已整理唐榮、蔡通彬、陳忠和與蔡金露四條人物／技藝線，9/17 另補入賴永富居家試作紀錄；這是田野素材整理進度，不等同完成四份正式逐字稿或取得全部公開授權。</p>
+        <p className="project-progress-note">超過十位包含獨立訪談、與吳淑芳同行訪查及她先前的尋訪；部分長輩離世或因重聽未能完成採錄。宋金山老師團隊的五位名冊另列，不合併宣稱已完成十五位正式訪談。<Link href="/projects/gonggen/results">查看 2026 計畫成果 →</Link></p>
       </section>
       <section className="section site-width" id="communication-results">
         <div className="section-heading archive-heading">
@@ -49,7 +49,7 @@ export default function GonggenProjectPage() {
         <div className="usability-grid">
           <article><strong>社群分享｜計畫內容介紹</strong><p>收錄團隊提供的Facebook貼文連結，作為本案對外分享紀錄，讓關心地方文化的朋友循原文了解計畫。</p><a href="https://www.facebook.com/20531316728/posts/10154009990506729/" target="_blank" rel="noopener noreferrer">閱讀Facebook原貼文 ↗</a></article>
           <article><strong>專案網站｜持續累積的成果</strong><p>整理人物訪談、農具製作、歌謠與食農影像，保留素材脈絡與實際進度，讓分散的田野紀錄能被查找與閱讀。</p><Link href="/education#black-bean-20260916">查看黑豆整地最新紀錄 →</Link></article>
-          <article><strong>自媒體短影片｜持續製作中</strong><p>現階段先呈現田野影片節錄，作為後續短影音製作素材；正式剪輯與發布後，再補上作品及社群連結。現場素材不等同已發布的短影音成品。</p></article>
+          <article><strong>自媒體短影片｜五支已製作</strong><p>摃梗記憶、採竹與黑豆旅程等五支短片及配套文案已製作；實際發布連結依刊登進度補登。</p><Link href="/projects/gonggen/results">查看成果整理 →</Link></article>
         </div>
         <p className="material-credit">社群原文連結由專案團隊提供；貼文全文、發布日期與互動資訊以Facebook原頁面為準，本頁不另推估觸及或互動數。</p>
       </section>
@@ -69,7 +69,7 @@ export default function GonggenProjectPage() {
           <article>
             <p className="archive-type">人物與生活史</p>
             <h3>從使用者的記憶看見勞動現場</h3>
-            <p>唐榮與陳忠和的口述，已提供養牛、換工、性別分工、作物輪作、雜貨店賒帳與廟口生活等背景。下一步以錄音回聽核對人名、年代與地方用語。</p>
+          <p>唐容與陳忠和的口述，提供換工、作物輪作、廟口生活等背景；公開文字依原音持續核對人名、年代與地方用語。</p>
           </article>
           <article>
             <p className="archive-type">工具與工法</p>
@@ -118,12 +118,12 @@ export default function GonggenProjectPage() {
         <article className="field-insight">
           <p className="eyebrow">黑豆種植最新紀錄｜2026.09.16</p>
           <h2>雨後整地，為黑豆播種做準備</h2>
-          <p>前幾週降雨使場地積水、土壤過濕，近日條件合適後進行曳引機鬆土。目前尚未播種，後續持續記錄；淑芳姐提供的往年種植素材另作教學參考，不混列為本次成果。</p>
+          <p>前幾週降雨使場地積水、土壤過濕，近日條件合適後進行曳引機鬆土。後續已辦理兒盟黑豆種植，田間回訪拍到豆莢；田區缺水、長勢不佳。淑芳姐提供的往年素材另作參考。</p>
           <Link className="arrow-link" href="/education#black-bean-20260916">查看今日整地影片與照片 <span aria-hidden="true">↗</span></Link>
         </article>
         <div className="section-heading archive-heading">
           <div><p className="eyebrow">紀錄片前期影像｜2026.07.21</p><h2>黑豆食農不是旁支，而是本案連向今天生活的第二條故事線</h2></div>
-          <p>第一批臨場拍攝雖未依正式腳本準備，仍記下社區客廳、豆腐第四代長輩、陳鈺益、黑豆豆漿炊煮與居民DIY，可在紀錄片中承接豆腐庄歷史與當代體驗。</p>
+          <p>早期拍攝記下社區客廳、曾家第三代老師傅、向他學習的陳鈺益、黑豆豆漿炊煮與居民 DIY，連起豆腐庄歷史與當代體驗。曾家舊店主要使用在地黃豆，與今日黑豆推廣分開記述。</p>
         </div>
         <div className="field-gallery">
           <figure className="field-photo">
@@ -367,17 +367,17 @@ export default function GonggenProjectPage() {
           <div className="section-heading archive-heading">
             <div>
               <p className="eyebrow">第一位正式耆老訪談｜2026.08.06</p>
-              <h2>從養牛、換工到摃梗，唐榮先生帶回一段農村勞動記憶</h2>
+              <h2>從養牛、換工到摃梗，唐容先生帶回一段農村勞動記憶</h2>
             </div>
             <p>淑芳姐主訪，攝影端同步照看單眼主畫面、DJI備援畫面、手機錄音與現場照片。訪談內容正依錄音、筆記與影像交叉整理。</p>
           </div>
           <div className="field-gallery interview-gallery">
             <figure className="field-photo field-photo-wide">
-              <img src="/field-notes/interview-20260806-main.jpg" alt="唐榮先生在家中接受塭仔摃梗紀錄片訪談" />
-              <figcaption>單眼主畫面記錄唐榮先生的表情與手勢；畫面將作為紀錄片第一部分「農村記憶與摃梗使用背景」的人物素材。</figcaption>
+              <img src="/field-notes/interview-20260806-main.jpg" alt="唐容先生在家中接受塭仔摃梗紀錄片訪談" />
+              <figcaption>單眼主畫面記錄唐容先生的表情與手勢；畫面將作為紀錄片第一部分「農村記憶與摃梗使用背景」的人物素材。</figcaption>
             </figure>
             <figure className="field-photo">
-              <img src="/field-notes/interview-20260806-wide.jpg" alt="唐榮先生、淑芳姐與在場長輩進行訪談的室內全景" />
+              <img src="/field-notes/interview-20260806-wide.jpg" alt="唐容先生、淑芳姐與在場長輩進行訪談的室內全景" />
               <figcaption>DJI備援全景保留訪談互動、現場長輩與居家空間，也能看見多機同步記錄的配置。</figcaption>
             </figure>
             <article className="field-insight">
@@ -393,7 +393,7 @@ export default function GonggenProjectPage() {
             <article><strong>下一步</strong><p>確認特殊台語詞、作物、年代與數字，追查收購商、朴子五金行及牛舍等人物與場域，補拍老照片、動作與環境。</p></article>
           </div>
           <p className="material-credit">
-            訪談日期：2026.08.06｜受訪者：唐榮｜主訪：吳淑芳｜影像與錄音：黃建凱及現場團隊。書面訪談與肖像授權待補簽；現階段僅公開進度摘要與低解析畫面，原始錄音、完整回答及個人資料不直接公開。
+            訪談日期：2026.08.06｜受訪者：唐容｜主訪：吳淑芳｜影像與錄音：黃建凱及現場團隊。書面訪談與肖像授權待補簽；現階段僅公開進度摘要與低解析畫面，原始錄音、完整回答及個人資料不直接公開。
           </p>
         </div>
       </section>

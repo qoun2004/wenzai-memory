@@ -1,1 +1,3 @@
-export default function ScheduleUpdate(){return <section className="section site-width" id="schedule-update"><div className="source-review-callout"><div><p className="eyebrow">活動紀錄與後續公告｜2026.11 更新</p><h2>10 月 3 日梗達人工作坊已轉為教案成果</h2><p>工作坊留下的製作、操作與安全內容，已進一步整理成三張教學圖卡，供成果展示、課程導讀及後續工作坊修訂使用。</p><p><strong>成果活動：</strong>舊版日期不再沿用；正式日期、時間與參加方式，待協會完成最終確認後公告。</p><p className="material-credit">網站只刊登已確認資訊，避免把製作中的邀請卡或海報日期誤作正式公告。</p></div></div></section>}
+import Link from "next/link";
+
+export default function ScheduleUpdate(){return <section className="section site-width" id="schedule-update"><div className="source-review-callout"><div><p className="eyebrow">活動紀錄｜2026.11</p><h2>成果展已於 11 月 9 日完成</h2><p>黃哲永老師與長輩吟唱、紀錄片放映、成果導覽、摃梗體驗及東石餐桌，將田野調查、工作坊與食農教材帶回地方現場。10 月 3 日梗達人工作坊製作及試用的內容，也已整理成教案。</p><p><Link href="/projects/gonggen/results">查看成果展與計畫成果 →</Link></p></div></div></section>}
