@@ -128,7 +128,7 @@ export default function Home() {
         <div className="section-heading">
           <div>
             <p className="eyebrow">大東石里海計畫</p>
-            <h2>第一批共好夥伴，其他名單持續補登</h2>
+            <h2>塭仔與白水湖的地方夥伴</h2>
           </div>
           <ArrowLink href="/satoumi">進入夥伴與地方服務板塊</ArrowLink>
         </div>
@@ -138,9 +138,6 @@ export default function Home() {
           </InfoCard>
           <InfoCard label="掌潭村白水湖" title="白水湖蚵學家・長花姐" status="公開資料已確認">
             <p>蚵田巡禮、牡蠣產業知識、串蚵與剖蚵等食漁體驗及在地產品。</p>
-          </InfoCard>
-          <InfoCard label="持續擴充" title="其他大東石共好夥伴" status="待補資料與確認">
-            <p>預留產品、體驗、小旅行、餐飲、導覽與團體服務欄位，依來源與合作關係逐筆上架。</p>
           </InfoCard>
         </div>
       </section>
@@ -176,7 +173,7 @@ export default function Home() {
               <p className="eyebrow">塭仔摃梗子計畫</p>
               <h2>三條正在交會的故事線</h2>
             </div>
-            <p>素材會隨訪談、拍攝、來源核對與社區授權逐步補齊。</p>
+            <p>從梗的製作、長輩記得的歌，到社區的黑豆田與豆腐桌，沿著三條線認識塭仔。</p>
           </div>
           <div className="theme-grid">
             {themes.map((theme, index) => (

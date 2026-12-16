@@ -47,10 +47,6 @@ export const metadata: Metadata = {
 function SiteHeader() {
   return (
     <header className="site-header">
-      <div className="preview-ribbon">
-        <span>內部預覽版</span>
-        <p>供協會、計畫人員與輔導單位檢視；內容仍在核對與授權整理中</p>
-      </div>
       <div className="site-width header-inner">
         <Link className="brand" href="/" aria-label="回到嘉義縣鄉村永續發展協會網站首頁">
           <span className="brand-mark">鄉</span>
@@ -111,7 +107,7 @@ function SiteFooter() {
       </div>
       <div className="site-width footer-bottom">
         <span>© 2026 社團法人嘉義縣鄉村永續發展協會</span>
-        <span>內容依訪談、來源與授權狀態逐步公開</span>
+        <span>地方口述・農事技藝・社區影像</span>
       </div>
     </footer>
   );

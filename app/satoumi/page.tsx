@@ -14,7 +14,7 @@ export default function SatoumiPage() {
         eyebrow="大東石里海計畫"
         title="從海、田、聚落到餐桌的共好網絡"
         lead="這是協會理事長與地方夥伴使用的區域行動概念：把養殖、雜糧、飲食、技藝、居民與遊程放回同一個生活地景裡，讓地方產品與服務能互相支持。"
-        note="本頁先建立可持續擴充的架構。正式範圍、完整夥伴名單與合作關係，將依協會文件及夥伴確認逐筆補登；目前的主力執行仍是2026塭仔摃梗子計畫。"
+        note="從塭仔的魚塭到白水湖的蚵田，認識沿海聚落的產業與帶領體驗的地方夥伴。"
       />
 
       <section className="section site-width">
@@ -30,7 +30,6 @@ export default function SatoumiPage() {
           <article className="satoumi-node node-wenzai"><small>本期主專案</small><strong>塭仔</strong><span>摃梗・黑豆・豆腐</span></article>
           <article className="satoumi-node node-baisuihu"><small>食漁夥伴</small><strong>白水湖／掌潭</strong><span>牡蠣・蚵田體驗</span></article>
           <article className="satoumi-node node-fishpond"><small>地方產業</small><strong>東石魚塭</strong><span>養殖・一夜干</span></article>
-          <article className="satoumi-node node-more"><small>預留擴充</small><strong>其他聚落與夥伴</strong><span>待確認後補登</span></article>
         </div>
       </section>
 
@@ -101,7 +100,6 @@ export default function SatoumiPage() {
                 <p className="history-year">夥伴共好</p>
                 <h3>讓地方產品與人一起被看見</h3>
                 <p>市集、體驗、導覽與產品展示，讓原本各自努力的養殖戶、店家、社區與青年夥伴有機會相互連結，累積成區域合作的基礎。</p>
-                <small>完整名單與個別合作內容將依夥伴確認持續補登。</small>
               </div>
             </article>
           </div>
@@ -175,16 +173,6 @@ export default function SatoumiPage() {
               </div>
             </article>
 
-            <article className="partner-card placeholder-card">
-              <div className="partner-monogram muted" aria-hidden="true"><span>＋</span><small>名單持續補登</small></div>
-              <div className="partner-content">
-                <p className="card-label">預留夥伴板塊</p>
-                <h3>其他大東石共好夥伴</h3>
-                <p>後續可依夥伴提供的正式名稱、所在聚落、產品與服務、預約方式、照片授權及合作關係逐筆建立專頁。</p>
-                <ul className="partner-tags"><li>餐飲與加工</li><li>農漁產品</li><li>導覽與體驗</li><li>場域與團體服務</li></ul>
-                <StatusBadge status="待補資料與確認" />
-              </div>
-            </article>
           </div>
         </div>
       </section>

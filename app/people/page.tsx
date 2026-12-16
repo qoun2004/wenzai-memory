@@ -40,7 +40,7 @@ const mapClusters: Array<{
         role: "協會理事長",
         relation: "協會治理與大東石里海願景",
         initials: "林",
-        status: "人物資料待補",
+        status: "協會理事長",
       },
       {
         name: "唐容",
@@ -199,7 +199,7 @@ export default function PeoplePage() {
             <span><i className="legend-dot photo" />已有影像</span>
             <span><i className="legend-dot pending" />照片或授權待補</span>
             <span><i className="legend-line" />人物與主題關聯</span>
-            <em>內部預覽・村落層級</em>
+            <em>依聚落瀏覽</em>
           </div>
           <div className="people-map" role="img" aria-label="東石地區聚落與地方關係人的相對位置示意圖">
             <div className="map-sea" aria-hidden="true"><span>臺灣海峽</span></div>
@@ -252,7 +252,7 @@ export default function PeoplePage() {
           <InfoCard label="地方行動" title="吳淑芳與長期社區工作">
             <p>連結在地人物、既有黑豆資料、食農經驗與大東石區域協作脈絡。</p>
           </InfoCard>
-          <InfoCard label="協會治理" title="林文達理事長與協會責任" status="正式資料待補">
+          <InfoCard label="協會治理" title="林文達理事長與協會責任" status="協會治理">
             <p>呈現協會作為受補助與執行主體的角色，以及計畫如何接續長期願景。</p>
           </InfoCard>
           <InfoCard label="傳承火苗" title="豆腐庄家族、第三代長輩與青年">

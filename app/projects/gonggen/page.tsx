@@ -36,7 +36,7 @@ export default function GonggenProjectPage() {
         <div className="fact-strip">
           <div className="fact"><strong>超過10位</strong><span>尋訪與訪談對象</span></div>
           <div className="fact"><strong>5場</strong><span>歌謠工作坊</span></div>
-          <div className="fact"><strong>1支</strong><span>超過五分鐘紀錄片</span></div>
+          <div className="fact"><strong>1支</strong><span>完整紀錄片・12 分 15 秒</span></div>
           <div className="fact"><strong>11月9日</strong><span>成果展已完成</span></div>
         </div>
         <p className="project-progress-note">超過十位包含獨立訪談、與吳淑芳同行訪查及她先前的尋訪；部分長輩離世或因重聽未能完成採錄。宋金山老師團隊的五位名冊另列，不合併宣稱已完成十五位正式訪談。<Link href="/projects/gonggen/results">查看 2026 計畫成果 →</Link></p>
@@ -49,7 +49,7 @@ export default function GonggenProjectPage() {
         <div className="usability-grid">
           <article><strong>社群分享｜計畫內容介紹</strong><p>收錄團隊提供的Facebook貼文連結，作為本案對外分享紀錄，讓關心地方文化的朋友循原文了解計畫。</p><a href="https://www.facebook.com/20531316728/posts/10154009990506729/" target="_blank" rel="noopener noreferrer">閱讀Facebook原貼文 ↗</a></article>
           <article><strong>專案網站｜持續累積的成果</strong><p>整理人物訪談、農具製作、歌謠與食農影像，保留素材脈絡與實際進度，讓分散的田野紀錄能被查找與閱讀。</p><Link href="/education#black-bean-20260916">查看黑豆整地最新紀錄 →</Link></article>
-          <article><strong>自媒體短影片｜五支已製作</strong><p>摃梗記憶、採竹與黑豆旅程等五支短片及配套文案已製作；實際發布連結依刊登進度補登。</p><Link href="/projects/gonggen/results">查看成果整理 →</Link></article>
+          <article><strong>自媒體短影片｜五支已製作</strong><p>摃梗記憶、採竹與黑豆旅程等五支短片及配套文案已製作，可在成果頁觀看。</p><Link href="/projects/gonggen/results">查看成果整理 →</Link></article>
         </div>
         <p className="material-credit">社群原文連結由專案團隊提供；貼文全文、發布日期與互動資訊以Facebook原頁面為準，本頁不另推估觸及或互動數。</p>
       </section>
@@ -57,57 +57,19 @@ export default function GonggenProjectPage() {
       <RecentResults />
       <HomeTrial />
       <LearningPosters />
-      <section className="section site-width" id="documentary-progress">
-        <div className="section-heading archive-heading">
-          <div>
-            <p className="eyebrow">紀錄片製作盤點｜2026.08.20</p>
-            <h2>已經拍到什麼，下一次為什麼而拍</h2>
-          </div>
-          <p>現階段先用可追溯的田野證據搭出五分鐘版本，不急著把尚未核對的年代、台語詞彙或單一口述寫成定論。</p>
-        </div>
-        <div className="documentary-progress-grid">
-          <article>
-            <p className="archive-type">人物與生活史</p>
-            <h3>從使用者的記憶看見勞動現場</h3>
-          <p>唐容與陳忠和的口述，提供換工、作物輪作、廟口生活等背景；公開文字依原音持續核對人名、年代與地方用語。</p>
-          </article>
-          <article>
-            <p className="archive-type">工具與工法</p>
-            <h3>把「會不會動」拍得比「長得像」更重要</h3>
-            <p>蔡通彬、蔡金露與陳忠和的試打意見，可相互核對材料、連接結構、翻轉角度與安全改良。下一輪需保留前後版本，量測並拍下卡頓與調整結果。</p>
-          </article>
-          <article>
-            <p className="archive-type">材料行動線</p>
-            <h3>找竹、採竹、乾燥，已形成可剪的過程</h3>
-            <p>8月12日的雨後勘查與8月18日正式採集，可以組成從受阻、找路到取得材料的連續段落；尚缺乾燥後選別、製作與正式試用。</p>
-          </article>
-          <article>
-            <p className="archive-type">聲音與當代延伸</p>
-            <h3>用歌聲、敲擊與食農回到今天</h3>
-            <p>歌謠工作坊、摃梗聲、豆腐炊煮與地方環境聲，可避免影片只剩訪談。第五場教唱與完整製作聲音仍是後續必要素材。</p>
-          </article>
-        </div>
-        <div className="documentary-next-cut">
-          <div>
-            <p className="eyebrow">下一版工作目標</p>
-            <h3>先完成一條「記憶 → 找材料 → 復刻 → 試打修正」的粗剪骨架</h3>
-          </div>
-          <p>訪談原音只使用已回聽、可辨識且授權範圍明確的片段；待核對內容先作剪輯註記，不作旁白定論。黑豆與歌謠作為連回當代生活的支線，等主工具線成立後再調整篇幅。</p>
-        </div>
-      </section>
       <section className="section section-tint">
         <div className="site-width prose-grid">
           <aside>
-            <p className="eyebrow">影片主線</p>
-            <StatusBadge status="田野與製作進行中" />
-            <p>五分鐘版本以「摃梗從記憶到復刻」為核心，黑豆與豆腐庄是地方產業延續的第二條線。</p>
+            <p className="eyebrow" id="documentary-progress">紀錄片《摃梗》</p>
+            <Link className="arrow-link" href="/projects/gonggen/results/#documentary">觀看完整紀錄片 →</Link>
+            <p>全片 12 分 15 秒，由吳淑芳的農事記憶出發，串起長輩口述、梗的製作、地方歌謠與黑豆食農。</p>
           </aside>
           <article>
-            <h2>從歌聲開始，回到一件工具，再走向今天</h2>
+            <h2>從農事記憶走進塭仔的今天</h2>
             <div className="steps">
-              <div className="step"><div><h3>先聽見歌聲</h3><p>長者、老屋、摃梗聲與雜糧落下的聲音，讓觀眾先進入地方記憶。</p></div></div>
+              <div className="step"><div><h3>聽吳淑芳說摃梗</h3><p>吳淑芳談起兒時幫忙農事的經驗，也說起長輩如何稱呼這項脫粒勞動。</p></div></div>
               <div className="step"><div><h3>鹽地、雜糧與農村換工</h3><p>透過空景、老照片與耆老訪談，理解工具為何在這裡出現。</p></div></div>
-              <div className="step"><div><h3>重新做出一件摃梗</h3><p>從刺竹採集、選材、處理、製作、修整到試用，保留手與材料的知識。</p></div></div>
+              <div className="step"><div><h3>重新做出一把梗</h3><p>從刺竹採集、選材、處理、製作、修整到試用，保留手與材料的知識。</p></div></div>
               <div className="step"><div><h3>從豆腐庄到黑豆食農</h3><p>連起老店記憶、黑豆種植、豆腐DIY與今天的傳承者。</p></div></div>
               <div className="step"><div><h3>保存之後，可以變成什麼</h3><p>教案、工作坊、小旅行與地方餐桌，讓記憶重新被使用。</p></div></div>
             </div>

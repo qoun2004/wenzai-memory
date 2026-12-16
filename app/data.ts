@@ -50,7 +50,7 @@ export const themes = [
     title: "從黃豆老店到黑豆豆腐",
     description:
       "重新整理豆腐庄的地方歷史，串起黑豆種植、DIY體驗、食農教案、地方餐桌與小旅行。",
-    status: "資料核對中",
+    status: "黑豆食農教育",
     href: "/education",
   },
 ];
@@ -67,15 +67,15 @@ export const archivePreview = [
     year: "2026",
     type: "田野紀錄",
     title: "摃梗、換工與鹽地雜糧人物訪談",
-    description: "第一位耆老訪談已於8月6日完成；公開摘要、聲音與逐字稿將依同意範圍分級。",
-    status: "1／10位完成・授權待確認",
+    description: "十一位長輩留下較完整的訪談，記錄曬豆、持梗敲打脫粒與相放伴換工的經驗。",
+    status: "地方口述",
   },
   {
     year: "2026.07",
     type: "交流協作",
     title: "台藝大團隊：豆腐、踏查與地圖製作",
-    description: "屬相關專案的第一階段紀錄，將清楚標示團隊、作者與專案歸屬。",
-    status: "資料整理中",
+    description: "台藝大團隊透過豆腐製作、聚落踏查與繪製地圖記錄地方生活。",
+    status: "聚落踏查",
   },
 ];
 
