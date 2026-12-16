@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import SourceGallery from "../../../source-gallery";
 
 export const metadata: Metadata = {
   title: "2026 摃梗計畫成果",
@@ -15,6 +16,15 @@ const work = [
 
 const shorts = ["摃梗是什麼", "誰還記得摃梗", "從一根竹子開始", "黑豆與食農生活", "讓記憶繼續被使用"];
 const features = ["梗達人採材與試作", "梗達人製作與工作坊", "黑豆田間與食農體驗"];
+
+const exhibitionPhotos = [
+  { file: "group.webp", caption: "鄉親在「摃梗成果展」布條後合影，當天使用的梗排在前方。" },
+  { file: "threshing.webp", caption: "兩排人面對面站在曬乾的作物旁，輪流舉梗、落梗。" },
+  { file: "song.webp", caption: "黃哲永老師手持麥克風，走到長輩身旁交流。" },
+  { file: "screening.webp", caption: "吳淑芳在樹下介紹計畫，鄉親圍坐觀看紀錄片。" },
+  { file: "display.webp", caption: "繩上掛著田調與活動照片，桌上並排展出圖文紀錄和農具。" },
+  { file: "table.webp", caption: "地方餐桌開席，長輩們圍在桌邊分菜、用餐。" },
+];
 
 export default function ResultsPage() {
   return <>
@@ -39,8 +49,9 @@ export default function ResultsPage() {
       <div className="section-heading archive-heading"><div><p className="eyebrow">計畫脈絡</p><h2>從過去，走到今天與下一次體驗</h2></div><p>農業機械化後，手工脫粒逐漸退出日常；低窪沿海屢經水患，也讓舊物與照片更難留存。這次以實物、訪談、現場操作與影音保存多種線索。</p></div>
       <div className="usability-grid">{work.map(item => <article key={item.title}><img src={item.image} alt={item.alt} style={{width:"100%",aspectRatio:"16 / 9",objectFit:"cover",borderRadius:12}}/><h3>{item.title}</h3><p>{item.text}</p></article>)}</div>
     </section>
-    <section className="section section-tint"><div className="site-width">
-      <div className="section-heading archive-heading"><div><p className="eyebrow">11 月 9 日｜塭仔的青春美夢</p><h2>成果展已完成</h2></div><p>黃哲永老師與長輩吟唱、紀錄片放映、成果導覽、摃梗體驗與東石餐桌，在同一個場域讓記憶回到人群。11 月 10 日已赴臺北完成期末審查報告。</p></div>
+    <section id="exhibition" className="section section-tint" style={{scrollMarginTop:"6rem"}}><div className="site-width">
+      <div className="section-heading archive-heading"><div><p className="eyebrow">11 月 9 日｜塭仔的青春美夢</p><h2>成果展現場</h2></div><p>黃哲永老師與長輩吟唱、紀錄片放映、成果導覽、摃梗體驗與東石餐桌，在同一個場域讓記憶回到人群。11 月 10 日已赴臺北完成期末審查報告。</p></div>
+      <SourceGallery base="/results-2026/exhibition" items={exhibitionPhotos} />
       <div className="usability-grid"><article><strong>現場展出</strong><p>摃梗實物、製作與口述圖文、黑豆與加工體驗材料、照片、教案與成果影片。</p></article><article><strong>影像成果</strong><p>完成 12 分 15 秒的《摃梗》紀錄片，並整理梗達人採集／製作、黑豆種植／食農等主題短片。宋金山老師提供五位受訪者的訪談影片與文字整理，以及梗的製作影像與工作坊紀錄。</p></article><article><strong>公開貼文</strong><p>協會以圖文記錄成果展的放映、吟唱與摃梗體驗。</p><a href="https://www.facebook.com/cceda/posts/pfbid0S1xcaMCAJzs2qH3sFZZcbQWC6Xa9wm4vXgDv6uAQBFTYRdLRwoYaN594Zy58b9x1l" target="_blank" rel="noopener noreferrer">閱讀成果展貼文 ↗</a></article></div>
     </div></section>
     <section className="section section-tint"><div className="site-width"><div className="section-heading archive-heading"><div><p className="eyebrow">可閱讀的教材</p><h2>兩套教案與手繪工序</h2></div><p>把採竹、組裝、操作安全、黑豆種植與餐桌體驗整理成可反覆使用的圖卡與冊子；宋金山老師的手繪工序與示範影像作為技藝分析的重要參考。</p></div><div className="usability-grid"><article><img src="/learning-materials/20261105/gonggen/01-cover.png" alt="梗達人工作坊教案封面" style={{width:"100%",maxWidth:320}}/><h3>梗達人工作坊教案</h3><p>五頁完整冊，包含工具、材料、製作與安全。</p><a href="/learning-materials/20261105/gonggen/gonggen-workshop-booklet.pdf">下載教案 PDF ↗</a></article><article><img src="/learning-materials/20261105/black-bean/01-cover.png" alt="黑豆食農教育教案封面" style={{width:"100%",maxWidth:320}}/><h3>黑豆食農教育教案</h3><p>九頁完整冊，串起土地、種植、採收與餐桌。</p><a href="/learning-materials/20261105/black-bean/black-bean-education-booklet.pdf">下載教案 PDF ↗</a></article></div></div></section>
