@@ -37,9 +37,10 @@ export default function Home() {
               這是協會長期整理大東石地方行動的入口：串起居民、聚落、產業、食農、環境與生活記憶，也讓每一次計畫留下的成果繼續被地方使用。
             </p>
             <div className="hero-actions">
-              <Link className="button button-accent" href="/about">
-                認識協會
+              <Link className="button button-accent" href="/projects/gonggen/results/#documentary">
+                觀看《摃梗》完整紀錄片
               </Link>
+              <Link className="button button-ghost" href="/about">認識協會</Link>
               <Link className="button button-ghost" href="/projects/gonggen">
                 進入塭仔摃梗子計畫
               </Link>
